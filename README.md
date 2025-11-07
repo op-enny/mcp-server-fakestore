@@ -2,6 +2,10 @@
 
 A [Model Context Protocol](https://modelcontextprotocol.io) (MCP) server that provides seamless access to the [Fake Store API](https://fakestoreapi.com) for AI assistants. Perfect for e-commerce demos, testing, and learning MCP development.
 
+<a href="https://glama.ai/mcp/servers/@op-enny/mcp-server-fakestore">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@op-enny/mcp-server-fakestore/badge" alt="Fake Store API Server MCP server" />
+</a>
+
 ## Features
 
 - 🛍️ **Complete E-commerce Data Access**: Products, carts, and users
